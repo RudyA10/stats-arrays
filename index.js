@@ -3,6 +3,7 @@
  * @returns {number} the length of the array
  */
 function getLength(numbers) {
+  return numbers.length;
   // TODO
 }
 
@@ -10,7 +11,12 @@ function getLength(numbers) {
  * @param {number[]} numbers an array of integers
  * @returns {number} the sum of the numbers
  */
+
 function getSum(numbers) {
+  let sum = 0;
+  for (let i = 0; i < numbers.length; i++) sum += numbers[i];
+  return sum;
+
   // TODO
 }
 
@@ -19,6 +25,7 @@ function getSum(numbers) {
  * @returns {number} the mean of the numbers
  */
 function getMean(numbers) {
+  return getSum(numbers) / getLength(numbers);
   // TODO
 }
 
@@ -27,6 +34,8 @@ function getMean(numbers) {
  * @returns {number} the smallest of the numbers
  */
 function getMin(numbers) {
+  let min = Math.min(...numbers);
+  return min;
   // TODO
 }
 
@@ -35,6 +44,8 @@ function getMin(numbers) {
  * @returns {number} the largest of the numbers
  */
 function getMax(numbers) {
+  let max = Math.max(...numbers);
+  return max;
   // TODO
 }
 
@@ -43,6 +54,7 @@ function getMax(numbers) {
  * @returns {number} the range of the numbers (max - min)
  */
 function getRange(numbers) {
+  return getMax(numbers) - getMin(numbers);
   // TODO
 }
 
@@ -51,6 +63,12 @@ function getRange(numbers) {
  * @returns {number[]} the even numbers in the array
  */
 function getEvens(numbers) {
+  let even = 0;
+  for (let i = 0; i <= numbers.length; i++) {
+    if (numbers[i] % 2 === 0);
+    even.push(numbers[i]);
+  }
+
   // TODO
 }
 
@@ -59,6 +77,11 @@ function getEvens(numbers) {
  * @returns {number[]} the odd numbers in the array
  */
 function getOdds(numbers) {
+  let odd = 0;
+  for (let i = 0; i <= numbers.length; i++) {
+    if (numbers(i) % 2 !== 0);
+    odd.push(numbers(i));
+  }
   // TODO
 }
 
