@@ -63,12 +63,13 @@ function getRange(numbers) {
  * @returns {number[]} the even numbers in the array
  */
 function getEvens(numbers) {
-  let even = 0;
-  for (let i = 0; i <= numbers.length; i++) {
-    if (numbers[i] % 2 === 0);
-    even.push(numbers[i]);
+  let even = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 === 0) {
+      even.push(numbers[i]);
+    }
   }
-
+  return even;
   // TODO
 }
 
@@ -77,11 +78,13 @@ function getEvens(numbers) {
  * @returns {number[]} the odd numbers in the array
  */
 function getOdds(numbers) {
-  let odd = 0;
-  for (let i = 0; i <= numbers.length; i++) {
-    if (numbers(i) % 2 !== 0);
-    odd.push(numbers(i));
+  let odd = [];
+  for (let i = 0; i < numbers.length; i++) {
+    if (numbers[i] % 2 !== 0) {
+      odd.push(numbers[i]);
+    }
   }
+  return odd;
   // TODO
 }
 
